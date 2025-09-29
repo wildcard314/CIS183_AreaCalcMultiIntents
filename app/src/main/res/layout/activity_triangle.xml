@@ -5,6 +5,174 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#9C27B0"
     tools:context=".Triangle">
 
+    <TextView
+        android:id="@+id/textView13"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="53dp"
+        android:text="Triganle"
+        android:textSize="34sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btn_v_tri_back"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="Back"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/textView14"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"
+        android:text="Perimeter: a+b+c"
+        app:layout_constraintStart_toStartOf="@+id/textView15"
+        app:layout_constraintTop_toBottomOf="@+id/textView13" />
+
+    <TextView
+        android:id="@+id/textView15"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="21dp"
+        android:text="Area: 1/2*base*height"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView14" />
+
+    <EditText
+        android:id="@+id/et_v_tri_sideB"
+        android:layout_width="0dp"
+        android:layout_height="36dp"
+        android:layout_marginTop="93dp"
+        android:layout_marginEnd="28dp"
+        android:layout_marginBottom="90dp"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/et_v_tri_Base"
+        app:layout_constraintEnd_toStartOf="@+id/et_v_tri_sideC"
+        app:layout_constraintStart_toEndOf="@+id/et_v_tri_sideA"
+        app:layout_constraintTop_toTopOf="@+id/textView15" />
+
+    <EditText
+        android:id="@+id/et_v_tri_height"
+        android:layout_width="108dp"
+        android:layout_height="36dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="38dp"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toTopOf="@+id/tv_v_tri_calculated"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/textView20" />
+
+    <EditText
+        android:id="@+id/et_v_tri_Base"
+        android:layout_width="108dp"
+        android:layout_height="36dp"
+        android:layout_marginTop="44dp"
+        android:layout_marginBottom="41dp"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toBottomOf="@+id/textView20"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/textView19" />
+
+    <EditText
+        android:id="@+id/et_v_tri_sideC"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="16dp"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toBottomOf="@+id/et_v_tri_sideB"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/et_v_tri_sideB"
+        app:layout_constraintTop_toTopOf="@+id/et_v_tri_sideB" />
+
+    <EditText
+        android:id="@+id/et_v_tri_sideA"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="27dp"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toBottomOf="@+id/et_v_tri_sideB"
+        app:layout_constraintEnd_toStartOf="@+id/et_v_tri_sideB"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/et_v_tri_sideB" />
+
+    <TextView
+        android:id="@+id/textView16"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="34dp"
+        android:layout_marginBottom="15dp"
+        android:text="Side B"
+        app:layout_constraintBottom_toTopOf="@+id/et_v_tri_sideB"
+        app:layout_constraintStart_toStartOf="@+id/et_v_tri_sideB" />
+
+    <TextView
+        android:id="@+id/textView17"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="33dp"
+        android:layout_marginBottom="15dp"
+        android:text="Side C"
+        app:layout_constraintBottom_toTopOf="@+id/et_v_tri_sideC"
+        app:layout_constraintEnd_toEndOf="@+id/et_v_tri_sideC" />
+
+    <TextView
+        android:id="@+id/textView18"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="33dp"
+        android:layout_marginBottom="15dp"
+        android:text="Side A"
+        app:layout_constraintBottom_toTopOf="@+id/et_v_tri_sideA"
+        app:layout_constraintStart_toStartOf="@+id/et_v_tri_sideA" />
+
+    <TextView
+        android:id="@+id/textView19"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="215dp"
+        android:layout_marginEnd="38dp"
+        android:layout_marginBottom="216dp"
+        android:text="Base"
+        app:layout_constraintBottom_toBottomOf="@+id/tv_v_tri_calculated"
+        app:layout_constraintEnd_toEndOf="@+id/et_v_tri_Base"
+        app:layout_constraintTop_toTopOf="@+id/textView14" />
+
+    <TextView
+        android:id="@+id/textView20"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="83dp"
+        android:layout_marginEnd="33dp"
+        android:text="Height"
+        app:layout_constraintEnd_toEndOf="@+id/et_v_tri_height"
+        app:layout_constraintTop_toBottomOf="@+id/textView19" />
+
+    <TextView
+        android:id="@+id/tv_v_tri_calculated"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="3dp"
+        android:layout_marginBottom="99dp"
+        android:text="Perimeter: Area:"
+        app:layout_constraintBottom_toTopOf="@+id/btn_v_tri_back"
+        app:layout_constraintEnd_toEndOf="@+id/et_v_tri_height" />
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,6 +1,9 @@
 package com.example.cis183_areacalcmultiintents;
 
+import android.app.Activity;
+import android.content.Intent;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.View;
 import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
@@ -22,6 +25,13 @@ public class MainActivity extends AppCompatActivity {
     Spinner sp_j_shapes;
     ArrayAdapter<String> spinneradapter;
     Button btn_j_start_GO;
+    Intent circle;
+    Intent triangle;
+    Intent square;
+    Intent rect;
+
+    int shape;
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -49,43 +59,86 @@ public class MainActivity extends AppCompatActivity {
 
         sp_j_shapes.setAdapter(spinneradapter);
 
+        //where to go and how to get there for all cotten eyed joes out there
+
+        circle = new Intent(MainActivity.this, circle.class);
+        triangle = new Intent(MainActivity.this, Triangle.class);
+        square = new Intent(MainActivity.this, square.class);
+        rect = new Intent(MainActivity.this, rectangle.class);
+
+        setupSpinnerChangeListener();
 
     }
     //listeners and functs
     public void setupSpinnerChangeListener()
     {
-        sp_j_shapes.setOnItemClickListener(new AdapterView.OnItemClickListener() {
+        sp_j_shapes.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
             @Override
-            public void onItemClick(AdapterView<?> parent, View view, int position, long id)
+            public void onItemSelected(AdapterView<?> parent, View view, int position, long id)
             {
                 if(position == 0)
                 {
                     //square
-
+                    shape = 0;
+                    buttonclickListener(shape);
                 }
                 else if (position == 1)
                 {
                     //rectangle
+                    shape = 1;
+                    buttonclickListener(shape);
 
                 }
                 else if (position == 2)
                 {
                     //circle
-
+                    shape = 2;
+                    buttonclickListener(shape);
                 }
                 else if (position == 3)
                 {
                     //triangle
-
+                    shape = 3;
+                    buttonclickListener(shape);
                 }
+            }
+
+            @Override
+            public void onNothingSelected(AdapterView<?> parent) {
 
             }
         });
+
     }
 
-    public void buttonclickListener()
+    public void buttonclickListener(int i)
     {
-
+        btn_j_start_GO.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v)
+            {
+                if(i == 0)
+                {
+                    startActivity(square);
+                }
+                else if(i == 1)
+                {
+                    startActivity(rect);
+                }
+                else if (i == 2)
+                {
+                    startActivity(circle);
+                }
+                else if(i == 3)
+                {
+                    startActivity(triangle);
+                }
+                else
+                {
+                    return;
+                }
+            }
+        });
     }
 
 

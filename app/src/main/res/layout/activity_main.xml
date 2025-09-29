@@ -5,6 +5,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#ED6D6D"
     tools:context=".MainActivity">
 
     <TextView
@@ -26,12 +27,13 @@
         android:layout_width="0dp"
         android:layout_height="0dp"
         android:layout_marginStart="45dp"
+        android:layout_marginTop="143dp"
         android:layout_marginEnd="45dp"
-        android:layout_marginBottom="40dp"
-        app:layout_constraintBottom_toTopOf="@+id/btn_v_start_go"
+        android:layout_marginBottom="184dp"
+        app:layout_constraintBottom_toTopOf="@+id/textView8"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textView" />
+        app:layout_constraintTop_toTopOf="parent" />
 
     <Button
         android:id="@+id/btn_v_start_go"
@@ -43,5 +45,16 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/sp_v_Shapes" />
+
+    <TextView
+        android:id="@+id/textView8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="39dp"
+        android:layout_marginBottom="356dp"
+        android:text=":)"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/btn_v_start_go"
         app:layout_constraintTop_toBottomOf="@+id/sp_v_Shapes" />
 </androidx.constraintlayout.widget.ConstraintLayout>
